@@ -51,7 +51,6 @@ draw-and-guess/
 - Loss: sparse categorical cross-entropy, Optimizer: Adam
 - Regularization: Dropout and early stopping
 
-## Syllabus mapping
-
-- Unit 1: activation functions (ReLU, softmax), forward/back propagation, cost function, classification, overfitting and regularization, validation and testing
-- Unit 2: convolution, filters, padding, pooling, weight sharing, LeNet-style CNN architecture, performance metrics, model deployment (Flask)
+## Screenshots
+<img width="1377" height="707" alt="Screenshot 2026-10-28 233416" src="https://github.com/user-attachments/assets/52aab1c7-12c8-4864-9ddf-c92e5c12d193" />
+<img width="1662" height="857" alt="image" src="https://github.com/user-attachments/assets/490a2ece-2b8e-451c-8cb3-5703a8a398db" />
